@@ -37,7 +37,7 @@ tree is byte-identical to the tree Muse delivered in
 descend from the repository's earlier history: 30 of 34 source files differ
 from that line and the commits the rc3 bundle named (`4d3c62fd`, `8d1877b4`)
 do not exist in it. The earlier history is therefore unprovable and is not
-claimed. See `INSTALL_FOR_INSTINCT.md`.
+claimed.
 
 ### N4 - project URLs
 The three `github.com/OWNER/...` placeholders are gone from `pyproject.toml`
@@ -84,7 +84,7 @@ per phase; each fix landed with regression tests that fail on the rc2 tree.
   kind of value it takes, path operands are jail-checked in every form
   (separated, attached, `--flag=value`), and unknown flags/programs are
   refused by default. This closes `env` as a launcher (reduced to a
-  print-only form - see docs/security.md for the disposition and the owner
+  print-only form - see docs/security.md for the disposition and the maintainers
   decision it waits on), `sort -o`/`uniq` write operands, `grep -f` and
   the `--files0-from` family, plus escapes found in the audit beyond the
   report (`sort --random-source`/`-T`, `grep --exclude-from`, `tail
@@ -181,7 +181,7 @@ per phase; each fix landed with regression tests that fail on the rc2 tree.
   3.10/3.11/3.12 matrix with ruff, bandit, the dependency audit, the full
   suite and the demo, and fails the build if any gate fails. It ships
   in-repo; it has not run on a hosted platform (no repository is hosted -
-  publication needs the owner's approval).
+  publication needs the maintainers' approval).
 
 ### Upgrading from rc2
 - **No database migration step.** The durable stores gain the
@@ -212,7 +212,7 @@ per phase; each fix landed with regression tests that fail on the rc2 tree.
 
 ## [0.2.0rc2] - identity applied (release candidate)
 
-The owner approved the project identity on 2026-12-07. This candidate carries it.
+The maintainers approved the project identity on 2026-12-07. This candidate carries it.
 The diff is names, docs and metadata only: no logic, interface or architecture
 changed, and the ORION core was not touched.
 
@@ -244,7 +244,7 @@ No code changes. Packaging, disclosure and identity work only.
   bounds, cost and durability limits.
 - `docs/dependencies.md`: zero runtime dependencies, optional extras with licenses.
 - `docs/name-options.md`: three identity options with pros and cons. No name applied.
-- `docs/release-checklist.md`: the gates, and what needs owner approval.
+- `docs/release-checklist.md`: the gates, and what needs maintainer approval.
 - `scripts/release.sh`, `scripts/devtest.sh`, `scripts/devtest_scenario.py`:
   build the candidate, run the clean-room developer test against the built wheel,
   and record the fingerprint and evidence.
@@ -254,7 +254,7 @@ No code changes. Packaging, disclosure and identity work only.
   limits.
 
 ### Why
-The hardening phase ended with a verdict of READY AFTER OWNER APPROVAL. This phase
+The hardening phase ended with a verdict of READY AFTER MAINTAINER APPROVAL. This phase
 freezes that exact code, proves the frozen artifacts are the ones tested, and
 states the limits where a reader will actually see them.
 

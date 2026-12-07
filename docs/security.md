@@ -45,7 +45,7 @@ hardening programme's governance forbids editing existing tests. Deleting
 `env` would have forced either a red suite or a forbidden test edit;
 constraining it is the disposition the programme sanctions for a program
 that can be made safe by a per-program argument validator. **Flagged for
-the owner's decision at acceptance:** if full removal is nevertheless
+the maintainers' decision at acceptance:** if full removal is nevertheless
 required, it is a one-line change whose only cost is rewriting that one
 test's probe.
 

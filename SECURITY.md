@@ -12,9 +12,9 @@ candidate, with a test that fails without the fix.
 
 ## Reporting a vulnerability
 
-Open a private security advisory through GitHub Security Advisories (if enabled
-for this repository). If private advisories are unavailable, contact the
-repository owner privately before disclosing details. Please include:
+Report it privately through GitHub's private vulnerability reporting: open the
+repository's **Security** tab, choose **Report a vulnerability**, and fill in the
+advisory form. Only the maintainers can see it. Please include:
 
 - what you ran, and the version (`sphinx_agent_runtime.__version__`);
 - the smallest reproduction you can build;

@@ -17,9 +17,9 @@ Everything here is run by `bash scripts/release.sh`, which writes the evidence t
 - [ ] `LICENSE`, `SECURITY.md`, `CONTRIBUTING.md` present and current
 - [ ] `release/fingerprint.json` written and committed
 
-## Before a public release (owner decisions, not engineering)
+## Before a public release (maintainer decisions, not engineering)
 
-- [ ] owner approves publication
+- [ ] maintainers approve publication
 - [x] project name decided: SPHINX, tagline "Think. Act. Verify.", attribution "by ORION" (2026-12-07)
 - [x] repository and PyPI names checked for availability (2026-12-07, see `docs/name-options.md`)
 - [ ] trademark cleared: a US registration for "SPHINX" exists in class 42 for
@@ -32,7 +32,7 @@ Everything here is run by `bash scripts/release.sh`, which writes the evidence t
       repository is hosted, and every gate so far was run locally)
 - [ ] a coverage floor agreed and measured
 
-## Never, without explicit owner approval
+## Never, without explicit maintainer approval
 
 - pushing to GitHub or PyPI
 - a public announcement

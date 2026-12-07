@@ -3,7 +3,7 @@
 ## 1. Install
 
 ```bash
-git clone <this repo> && cd sphinx-agent-runtime
+git clone https://github.com/Orion-eg/sphinx-agent-runtime.git && cd sphinx-agent-runtime
 python -m pip install -e .
 python -m unittest discover -s tests -t .    # 290 tests
 ```

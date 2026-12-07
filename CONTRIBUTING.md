@@ -3,7 +3,7 @@
 ## Setup
 
 ```bash
-git clone <repo> && cd sphinx-agent-runtime
+git clone https://github.com/Orion-eg/sphinx-agent-runtime.git && cd sphinx-agent-runtime
 python -m pip install -e ".[dev]"
 bash scripts/ci.sh          # ruff, bandit, dependency audit, tests, proofs
 ```
@@ -48,4 +48,4 @@ test that proves it. One logical change per commit.
 
 `scripts/release.sh` builds the candidate and records its fingerprint;
 `docs/release-checklist.md` lists the gates. Nothing is published from this
-repository without the owner's explicit approval.
+repository without the maintainers' explicit approval.

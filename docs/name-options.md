@@ -1,6 +1,6 @@
 # Project identity: the decision, and the options weighed
 
-**Decided by the owner on 2026-12-07.**
+**Decided by the maintainers on 2026-12-07.**
 
 | Field | Value |
 | --- | --- |
@@ -32,7 +32,7 @@ trademark work is needed before a public release.
 - It reads as part of ORION, which stays private. External developers may assume
   they need the private system, or that the public project is a subset of it.
 - The mark belongs to the parent project. Publishing under it needs a trademark
-  check and, if the owner ever licenses ORION, a clear separation of the two.
+  check and, if the maintainers ever licenses ORION, a clear separation of the two.
 - It makes the library harder to adopt on its own merits; the name carries
   baggage that the code does not.
 - Search results will mix the two projects permanently.
@@ -77,9 +77,9 @@ Nothing astronomical. Candidates: **Attest**, **Keel**, **Warrant**. Example:
 
 ## Recommendation
 
-Option B, with a name checked for availability, if the owner wants the lineage
+Option B, with a name checked for availability, if the maintainers wants the lineage
 visible. Option C if the goal is a standalone library that stands on its own.
-Option A only if the owner intends the public project to remain explicitly tied
+Option A only if the maintainers intends the public project to remain explicitly tied
 to ORION.
 
 **None of this is applied.** Whatever is chosen, the change is: package name in
@@ -116,4 +116,4 @@ financial compliance under the same word mark.
 
 What that means in practice: nothing is blocked for private, unpublished use. A
 public launch under the name SPHINX in the AI-agent software space is the case a
-lawyer needs to look at, and that decision belongs to the owner.
+lawyer needs to look at, and that decision belongs to the maintainers.
