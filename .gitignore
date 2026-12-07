@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+build/
+dist/
+*.db
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+.venv/
+venv/
+
+# Test and build output
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/

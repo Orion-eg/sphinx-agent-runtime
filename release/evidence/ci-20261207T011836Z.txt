@@ -1,0 +1,38 @@
+== python: Python 3.12.3
+== install
+== ruff
+All checks passed!
+== bandit
+[manager]	WARNING	Test in comment: jitter is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: not is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: crypto is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: placeholders is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: only is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: see is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: above is not a test name or id, ignoring
+[tester]	WARNING	nosec encountered (B608), but no failed test on file src/sphinx_agent_runtime/state/sqlite_store.py:262
+[manager]	WARNING	Test in comment: a is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: transient is not a test name or id, ignoring
+bandit: 0 issues across 3816 lines
+== pip-audit
+runtime dependencies declared: 0
+nothing to audit: the package ships with no runtime dependencies
+== tests
+
+----------------------------------------------------------------------
+Ran 286 tests in 36.549s
+
+OK
+== demo (8 end-to-end proofs)
+sphinx-agent-runtime demo - 2026-12-07T01:19:23.087424+00:00
+[PASS] 1 task success: status=succeeded verified=True evidence={'note_id': 'note-1', 'title': 'buy milk'}
+[PASS] 2 tool failure: status=failed attempts=3 error='step 0 (x.unstable) did not complete: RuntimeError: upstream API returned 500'
+[PASS] 3 provider outage: status=failed code=all_providers_failed attempts=3
+[PASS] 4 retry: provider_calls=3 attempts=[('scripted', 1, False), ('scripted', 2, False), ('scripted', 3, True)]
+[PASS] 5 execution-state recovery: reclaimed_by=worker-B attempts=2 status=succeeded
+[PASS] 6 unauthorized action refused: status=failed code=not_authorized step=refused
+[PASS] 7 no false success claim: status=failed summary='step 0 (notes.add) did not complete: unverified: row is not in the store'
+[PASS] 8 session isolation: s2_visible_notes=0 s2_memory_recall=0
+
+8/8 checks passed
+== all gates passed

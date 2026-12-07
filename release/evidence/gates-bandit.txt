@@ -1,0 +1,6 @@
+== bandit
+[manager]	WARNING	Test in comment: see is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: above is not a test name or id, ignoring
+[tester]	WARNING	nosec encountered (B608), but no failed test on file src/sphinx_agent_runtime/state/sqlite_store.py:259
+[manager]	WARNING	Test in comment: a is not a test name or id, ignoring
+[manager]	WARNING	Test in comment: transient is not a test name or id, ignoring

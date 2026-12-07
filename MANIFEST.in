@@ -1,0 +1,7 @@
+include README.md LICENSE CHANGELOG.md Dockerfile
+recursive-include docs *.md
+exclude release/REPORT.md
+exclude docs/final-report.md
+recursive-include examples *.py
+recursive-include scripts *.py *.sh
+recursive-include tests *.py

@@ -1,0 +1,3 @@
+-- 3.10: Ran 286 tests in 20.155s  OK (skipped=22) 
+-- 3.11: Ran 286 tests in 20.131s  OK (skipped=22) 
+-- 3.12: Ran 286 tests in 36.844s  OK 

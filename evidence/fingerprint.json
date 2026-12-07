@@ -1,0 +1,59 @@
+{
+  "version": "0.2.0rc5",
+  "git_commit": "6042de7d532e9093e76522fcfc75353bff96e0ac",
+  "git_dirty": false,
+  "built_at": "2026-12-07T07:07:30.238214+00:00",
+  "python": "3.10.12",
+  "artifacts": [
+    {
+      "name": "sphinx_agent_runtime-0.2.0rc5-py3-none-any.whl",
+      "bytes": 75304,
+      "sha256": "fb0cbbc75b4c2edc09cc9b09c3af588c1fcaeca0206aca6bd5a6bceb2207bb20"
+    },
+    {
+      "name": "sphinx_agent_runtime-0.2.0rc5.tar.gz",
+      "bytes": 152889,
+      "sha256": "e260130ec4c074839c987c4d8b89ad480648ec393a760f65e4404130a0638d70"
+    }
+  ],
+  "evidence": [
+    {
+      "name": "ci-20261207T011836Z.txt",
+      "sha256": "40e5cde5701aab7d5ed375de1fc3df091cf24fe982477d130f5841f52eea2f50"
+    },
+    {
+      "name": "compare-import.txt",
+      "sha256": "168439a30738f0977abce69e60f9a3dfb4fc1f0b499d2d89f66b29dd82790a48"
+    },
+    {
+      "name": "devtest-transcript.txt",
+      "sha256": "f434fc76b5855be56caad3ae743a37cccb02a3c11cdc9fddfa89cc62dd8df98e"
+    },
+    {
+      "name": "gates-bandit.txt",
+      "sha256": "c4993326fc38e46d4ccac13ecf146c4ce36cb754af9d52618e382d4ad351aa82"
+    },
+    {
+      "name": "gates-ruff.txt",
+      "sha256": "e34e9f38392c89015add75973f5ad41fe1bbb9cc4cc05fbb820836382522d5bd"
+    },
+    {
+      "name": "python-matrix.txt",
+      "sha256": "cfb8cbb73101887df491962d21c382f3e896e4794693b04f94a8bd42c60caac1"
+    }
+  ],
+  "tests": {
+    "unittest": {
+      "ran": 290,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "ok": true,
+      "failure_tests": [],
+      "error_tests": []
+    },
+    "end_to_end_proofs": "8/8",
+    "devtest_checks": "12/12"
+  },
+  "note": "internal release candidate for SPHINX (by ORION); nothing is published"
+}

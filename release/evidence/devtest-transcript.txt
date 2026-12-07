@@ -1,0 +1,21 @@
+=== external developer clean-room run ===
+date: 2026-12-07T07:06:18Z
+python: Python 3.10.12
+installed from: sphinx_agent_runtime-0.2.0rc5-py3-none-any.whl (offline: --no-index --no-deps)
+docs followed: docs/quickstart.md, docs/tools.md, docs/providers.md, docs/storage.md
+working directory: /tmp/devtest-mQBd64 (no repository, no project files on the path)
+
+[PASS] 1 install: imported sphinx_agent_runtime 0.2.0rc5 from /tmp/devtest-mQBd64/venv/lib/python3.10/site-packages/sphinx_agent_runtime/__init__.py
+[PASS] 2 configure model key: provider=local base_url=http://127.0.0.1:38009/v1
+[PASS] 3 register a new tool: tool=temp.convert side_effects=True
+[PASS] 4 create an agent: store=SqliteRunStore tools=['temp.convert']
+[PASS] 5 give it a goal: goal='convert 100C to Fahrenheit and keep the result' session=dev-session
+[PASS] 6 generate a plan: steps=['temp.convert'] provider=local
+[PASS] 7 execute the steps: status=succeeded step=succeeded result={'celsius': 100, 'fahrenheit': 212.0}
+[PASS] 8 record the results: store=SqliteRunStore run_id=run_6f03d4691a31405c persisted_status=succeeded events=['run.claimed', 'plan.created', 'step.started', 'step.finished', 'run.succeeded']
+[PASS] 9 verify the execution independently: verifier=temp.convert verified=True evidence={'stored': 212.0} cache={'100': 212.0}
+[PASS] 10a handle failure: status=failed code=step_failed error='step 0 (temp.convert) did not complete: ValueError: below absolute zero'
+[PASS] 10b recover state: first_claim=worker-A reclaimed_by=worker-B attempts=2 status=succeeded
+[PASS] provider calls: calls=3 auth_header_present=True
+
+12/12 checks passed
