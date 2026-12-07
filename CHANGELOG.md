@@ -224,7 +224,7 @@ changed, and the ORION core was not touched.
 - Environment variables `ORION_RUNTIME_*` -> `SPHINX_RUNTIME_*`.
 - Default SQLite file `orion-runs.db` -> `sphinx-runs.db`.
 - README, SECURITY, CONTRIBUTING, docs, examples and scripts carry the new name.
-- `docs/name-options.md` records the decision and keeps the options as history.
+- The identity decision was recorded in a naming document that is no longer part of this repository.
 - `docs/final-report.md` and `release/REPORT.md` are dated reports and keep their
   original wording; both are excluded from the sdist.
 
@@ -243,7 +243,7 @@ No code changes. Packaging, disclosure and identity work only.
   isolation, injection mitigation not immunity, no multi-tenancy, tool permission
   bounds, cost and durability limits.
 - `docs/dependencies.md`: zero runtime dependencies, optional extras with licenses.
-- `docs/name-options.md`: three identity options with pros and cons. No name applied.
+- A naming document with three identity options (no longer part of this repository). No name applied.
 - `docs/release-checklist.md`: the gates, and what needs maintainer approval.
 - `scripts/release.sh`, `scripts/devtest.sh`, `scripts/devtest_scenario.py`:
   build the candidate, run the clean-room developer test against the built wheel,

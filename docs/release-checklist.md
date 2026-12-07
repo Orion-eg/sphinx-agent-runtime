@@ -21,7 +21,7 @@ Everything here is run by `bash scripts/release.sh`, which writes the evidence t
 
 - [ ] maintainers approve publication
 - [x] project name decided: SPHINX, tagline "Think. Act. Verify.", attribution "by ORION" (2026-12-07)
-- [x] repository and PyPI names checked for availability (2026-12-07, see `docs/name-options.md`)
+- [x] repository and PyPI names checked for availability (2026-12-07)
 - [ ] trademark cleared: a US registration for "SPHINX" exists in class 42 for
       AI-agent software services (Sphinx Labs, Inc.), so legal advice is needed
       before a public launch under this name

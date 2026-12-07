@@ -6,7 +6,7 @@
 
 **Think. Act. Verify.** _by ORION_
 
-![ci](https://img.shields.io/badge/ci-python%203.10%20%7C%203.11%20%7C%203.12-brightgreen)
+[![ci](https://github.com/Orion-eg/sphinx-agent-runtime/actions/workflows/ci.yml/badge.svg)](https://github.com/Orion-eg/sphinx-agent-runtime/actions/workflows/ci.yml)
 ![tests](https://img.shields.io/badge/tests-290%20passing-informational)
 ![runtime dependencies](https://img.shields.io/badge/runtime%20dependencies-0-brightgreen)
 ![license](https://img.shields.io/badge/license-MIT-blue)
